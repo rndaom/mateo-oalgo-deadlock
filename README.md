@@ -44,13 +44,38 @@ Keep a note of the filename. Never overwrite an existing pack. If your setup doe
 
 Mateo’s full model follows Rem’s animations. Six portraits, new ability icons and custom lettering carry through to hero select and the HUD. In the holiday hideout, follow the Vote Mateo posters to find a sleeping key and a copy of *K is for Keys*.
 
-| Hero select | Mateo’s model |
-| --- | --- |
-| [![Mateo’s portrait, lettering and ability icons](images/hero-select.jpg)](images/hero-select.jpg) | [![Mateo holding the pillow and candle gun in the snow](images/player-model.jpg)](images/player-model.jpg) |
-| **Vote Mateo** | **Key Remlings** |
-| [![Mateo resting against the pillow under his campaign posters](images/mateo.jpg)](images/mateo.jpg) | [![A brass key tucked under a purple blanket beside candy canes](images/key-remlings.jpg)](images/key-remlings.jpg) |
-| **Pillow Toss** | **Naptime** |
-| [![Pillow Toss bursts in purple light around Abrams](images/pillow-toss.jpg)](images/pillow-toss.jpg) | [![Mateo casts Naptime in the practice range](images/naptime.jpg)](images/naptime.jpg) |
+<table>
+  <tr>
+    <td width="50%">
+      <a href="images/hero-select.jpg"><img src="images/hero-select.jpg" alt="Mateo’s portrait, lettering and ability icons"></a><br>
+      <strong>Hero select</strong>
+    </td>
+    <td width="50%">
+      <a href="images/player-model.jpg"><img src="images/player-model.jpg" alt="Mateo holding the pillow and candle gun in the snow"></a><br>
+      <strong>Mateo’s model</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="images/mateo.jpg"><img src="images/mateo.jpg" alt="Mateo resting against the pillow under his campaign posters"></a><br>
+      <strong>Vote Mateo</strong>
+    </td>
+    <td width="50%">
+      <a href="images/key-remlings.jpg"><img src="images/key-remlings.jpg" alt="A brass key tucked under a purple blanket beside candy canes"></a><br>
+      <strong>Key Remlings</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="images/pillow-toss.jpg"><img src="images/pillow-toss.jpg" alt="Pillow Toss bursts in purple light around Abrams"></a><br>
+      <strong>Pillow Toss</strong>
+    </td>
+    <td width="50%">
+      <a href="images/naptime.jpg"><img src="images/naptime.jpg" alt="Mateo casts Naptime in the practice range"></a><br>
+      <strong>Naptime</strong>
+    </td>
+  </tr>
+</table>
 
 [Download all seven screenshots](https://github.com/rndaom/mateo-oalgo-deadlock/releases/download/v1.0.0/Mateo-OAlgo-Screenshots-1080p.zip) · Native 1920×1080 fullscreen. Other cosmetics visible in the captures are separate mods.
 
