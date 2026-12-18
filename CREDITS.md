@@ -21,7 +21,7 @@ The model licenses apply to those source models. Other material in this project 
 | [o algo meme (ALL VERSIONS)](https://www.youtube.com/watch?v=nq8GZU0uWWI) and [Part 2](https://www.youtube.com/watch?v=oZTnwb6dit4) | funny memes daily |
 | [KIES KIES KIES O ALGO O ALGO](https://www.youtube.com/watch?v=T-SxuGsipa0) | YTSFX |
 
-The clips were edited, timed, level matched and assigned to game events. The first *ALL VERSIONS* compilation also credits @neglevin and other prompt creators. These channel names identify the uploads used. The original creators of individual recordings and permission to redistribute them remain unverified.
+The clips were edited, timed, level matched and assigned to game events. The first *ALL VERSIONS* compilation also credits @neglevin and other contributors. These channel names identify the uploads used. The original creators of individual recordings and permission to redistribute them remain unverified.
 
 ## Game and typography
 
